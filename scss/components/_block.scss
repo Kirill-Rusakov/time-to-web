@@ -1,0 +1,21 @@
+.block {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1rem;
+
+    padding: 5rem;
+
+    box-shadow: 1px 1px 10px 1px $black-color;
+
+    &__desc {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    &__buttons {
+        display: flex;
+        align-items: center;
+        gap: 3rem;
+    }
+}
