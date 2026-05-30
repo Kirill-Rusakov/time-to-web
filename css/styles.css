@@ -1,0 +1,251 @@
+@charset "UTF-8";
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+  transition: all 0.2s ease-in;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+a, button, input, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  color: inherit;
+}
+
+button {
+  background-color: transparent;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul, ol, li {
+  list-style-type: none;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@font-face {
+  font-family: "Gilroy";
+  src: url("./../fonts/Gilroy-Black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url("./../fonts/Gilroy-Bold.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url("./../fonts/Gilroy-Extrabold.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url("./../fonts/Gilroy-Heavy.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url("./../fonts/Gilroy-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url("./../fonts/Gilroy-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url("./../fonts/Gilroy-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url("./../fonts/Gilroy-Semibold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url("./../fonts/Gilroy-Thin.woff2") format("woff2");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url("./../fonts/Gilroy-UltraLight.woff2") format("woff2");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+body {
+  font-family: "Gilroy", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #131313;
+}
+
+.container {
+  max-width: 192rem;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.header {
+  padding: 1rem 0;
+  background-color: #131313;
+}
+.header__wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #f4f4f4;
+}
+
+.banner {
+  position: relative;
+  height: 80vh;
+  background-color: #131313;
+}
+.banner::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 5%;
+  width: 60rem;
+  height: 50rem;
+  background: url("./../img/banner/banner-img.png") center/cover no-repeat;
+}
+.banner__desc {
+  position: absolute;
+  top: 40%;
+  left: 5%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 45%;
+  color: #f4f4f4;
+}
+.banner__buttons {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.logo {
+  position: relative;
+}
+.logo::before {
+  content: "Разработка сайтов";
+  position: absolute;
+  bottom: 25%;
+  right: 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #f00f00;
+}
+
+.nav__list {
+  display: flex;
+  align-items: center;
+  gap: 5rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+.nav__list li:hover {
+  color: #f00f00;
+}
+.nav--down {
+  width: 100%;
+  margin-top: 2rem;
+}
+.nav--down .nav__list {
+  justify-content: end;
+  font-size: 1.6rem;
+}
+.nav--down .nav__list li img {
+  width: 2rem;
+  height: 2rem;
+  cursor: pointer;
+}
+.nav--down .nav__list li img:hover {
+  transform: rotate(45deg);
+}
+
+.link {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+.link:hover {
+  text-decoration: underline;
+}
+
+.button {
+  padding: 1rem;
+  border: 1px solid #f4f4f4;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+.button:hover {
+  border-radius: 20%;
+}
+.button--white {
+  background-color: #f4f4f4;
+  color: #131313;
+}
+.button--white:hover {
+  border-radius: 0%;
+  background-color: transparent;
+  color: #f4f4f4;
+}
+.button--border-none {
+  border: none;
+}
+.button--border-none:hover {
+  opacity: 0.7;
+}
+
+.title {
+  font-size: clamp(3.6rem, 5vw, 4.4rem);
+  font-weight: 700;
+}
+
+.text {
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.5;
+}/*# sourceMappingURL=styles.css.map */
